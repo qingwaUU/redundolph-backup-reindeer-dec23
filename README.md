@@ -8,7 +8,7 @@
 
 ## Why it works
 
-"Redundolph" fuses *redundant* — literally a backup, kept in reserve — with *Rudolph*, so the name itself explains the job in a single invented word. The economy is the joke: a question and a one-word answer, no setup wasted, and it lands instantly for anyone who knows the red-nosed original. It also sounds like a real reindeer name, close enough to Rudolph to feel like family and distinct enough to be remembered.
+"Redundolph" fuses *redundant* — literally a backup, kept in reserve — with *Rudolph*, so the name itself explains the job in a single invented word. The economy is the joke: a question and a one-word answer, no setup wasted, and it lands instantly for anyone who knows the red-nosed original. It also sounds like a real reindeer name — close enough to Rudolph to feel like family, distinct enough to be remembered, and the redundant+Rudolph pun does all the explaining.
 
 ## How to run
 
