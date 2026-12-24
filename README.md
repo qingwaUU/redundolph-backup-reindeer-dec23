@@ -8,7 +8,7 @@
 
 ## Why it works
 
-"Clause B" is a double pun: it echoes *Santa Claus* while literally naming the backup plan — Plan B. The second half makes the job unmistakable: this is the understudy reindeer who only flies when Rudolph calls in sick. Name, backup identity, and joke all land in one short line, with no setup wasted.
+"Clause B" is a double pun: it echoes *Santa Claus* while literally naming the backup plan — Plan B. The second half makes the job unmistakable: this is the understudy reindeer who only flies when Rudolph calls in sick. Name, backup role, and joke all land in one short line, with no setup wasted.
 
 ## How to run
 

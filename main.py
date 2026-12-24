@@ -2,7 +2,8 @@
 """Santa's backup reindeer — one-line naming entry (attempt 2).
 
 Writes the single entry line to /output/entry.txt by default,
-or to the path given as argv[1] if provided. Pure standard library.
+or to the path given as argv[1] if provided. Pure standard library,
+with length and single-line checks before anything is written.
 The name is the joke: Clause B — a wink at Santa Claus — is
 Santa's Plan B, the understudy who flies only if Rudolph calls in sick.
 """
