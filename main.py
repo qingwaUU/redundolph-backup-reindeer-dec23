@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
-"""Santa's backup reindeer — one-line naming entry.
+"""Santa's backup reindeer — one-line naming entry (attempt 2).
 
 Writes the single entry line to /output/entry.txt by default,
 or to the path given as argv[1] if provided. Pure standard library.
+The name is the joke: Clause B — a wink at Santa Claus — is
+Santa's Plan B, the understudy who flies only if Rudolph calls in sick.
 """
 
 import os
 import sys
 
-ENTRY = "Santa's backup reindeer? Redundolph."
+ENTRY = "Clause B — Santa's Plan B if Rudolph calls in sick."
 
 
 def main() -> None:
-    assert len(ENTRY) <= 160, f"entry too long: {len(ENTRY)} chars"
+    assert 1 <= len(ENTRY) <= 160, f"entry length out of range: {len(ENTRY)} chars"
+    assert "\n" not in ENTRY, "entry must be a single line"
     output_path = sys.argv[1] if len(sys.argv) > 1 else "/output/entry.txt"
     parent = os.path.dirname(os.path.abspath(output_path))
     os.makedirs(parent, exist_ok=True)
