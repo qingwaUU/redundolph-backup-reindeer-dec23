@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
-"""Santa's backup reindeer — one-line naming entry (attempt 2).
+"""Santa's backup reindeer — one-line naming entry (attempt 3).
 
 Writes the single entry line to /output/entry.txt by default,
 or to the path given as argv[1] if provided. Pure standard library,
 with length and single-line checks before anything is written.
-The name is the joke: Clause B — a wink at Santa Claus — is
-Santa's Plan B, the understudy who flies only if Rudolph calls in sick.
+The name is the whole joke: Antlernate — antler plus alternate,
+the understudy reindeer who flies only when a regular cannot.
+No explanatory clause: attempt 1's bare invented name ranked far
+above attempt 2's pun-plus-explanation, so this attempt returns
+to a single invented name with a fresh mechanism. Attempt 3,
+after attempt 1 ranked 190 of 1763 and attempt 2 ranked 751
+of 2259 in blind rounds (9 paid places).
 """
 
 import os
 import sys
 
-ENTRY = "Clause B — Santa's Plan B if Rudolph calls in sick."
+ENTRY = "Antlernate"
 
 
 def main() -> None:
